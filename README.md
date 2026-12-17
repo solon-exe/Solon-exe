@@ -54,7 +54,7 @@ I'm interested in building thoughtful mobile experiences and exploring how AI an
   <tr>
     <td align="center">
       <strong>Software engineering</strong><br/>
-      Git · GitHub · Object-oriented programming · MVC · MVVM
+      Git · GitHub · Object-oriented programming · MVC · MVVM · CI/CD
     </td>
     <td align="center">
       <strong>AI &amp; development workflow</strong><br/>
