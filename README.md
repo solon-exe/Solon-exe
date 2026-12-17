@@ -86,6 +86,6 @@ Codex · Agent Skills · CLI workflows · Machine learning · Computer vision
 
 <img src="https://github-readme-stats.vercel.app/api?username=solon-exe&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=151319&title_color=c4b5fd&text_color=e4e0eb&icon_color=a78bfa&border_color=38313f" alt="GitHub activity statistics"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=solon-exe&bg_color=151319&color=c4b5fd&line=a78bfa&point=e4e0eb&area=true&area_color=604a8f&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+<img src="./assets/contributions.svg" alt="GitHub contribution activity graph" width="100%"/>
 
 </div>
