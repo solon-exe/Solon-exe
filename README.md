@@ -30,6 +30,12 @@ I'm interested in building thoughtful mobile experiences and exploring how AI an
 
 Swift · SwiftUI · Xcode · SwiftData · async/await
 
+**Design & prototyping**
+
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" height="44"/>
+
+Figma · Figma Make
+
 **Data & integrations**
 
 <img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" height="44"/>
