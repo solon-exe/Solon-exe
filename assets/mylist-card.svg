@@ -21,7 +21,9 @@
     <text x="132" y="59" fill="#f6f2fa" font-size="32" font-weight="700">MyList</text>
     <text x="133" y="86" fill="#bcb2ca" font-size="16">Shopping companion for iOS</text>
     <rect x="774" y="29" width="120" height="32" rx="16" fill="#25212e" stroke="#51475e"/>
-    <circle cx="789" cy="45" r="4.5" fill="#b7a7d1"/>
+    <circle cx="789" cy="45" r="4.5" fill="#b7a7d1">
+      <animate attributeName="opacity" values="1;.5;1" dur="6s" repeatCount="indefinite"/>
+    </circle>
     <text x="802" y="50" font-size="12.5" font-weight="700" fill="#d6cce5" letter-spacing=".4">PLANNED</text>
     <text x="133" y="121" fill="#e1dce8" font-size="19">Collect product links from different stores in one place,</text>
     <text x="133" y="145" fill="#e1dce8" font-size="19">retrieve product details and receive price change alerts.</text>

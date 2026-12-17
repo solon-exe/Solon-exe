@@ -14,6 +14,8 @@ I'm a seventh-semester Computer Science student focused on native iOS developmen
 
 I'm interested in building thoughtful mobile experiences and exploring how AI and machine learning can enhance the apps we use every day.
 
+<img src="./assets/section-divider.svg" alt="" width="100%"/>
+
 ## Featured projects
 
 <a href="https://github.com/solon-exe/MySelf">
@@ -24,47 +26,58 @@ I'm interested in building thoughtful mobile experiences and exploring how AI an
 
 ## Technologies & tools
 
-**Native iOS**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=apple,swift&theme=dark" alt="Apple and Swift" height="44"/>
+<img src="./assets/skills-animated.svg" alt="Apple, Swift, Figma, Firebase, Python, C, Java, Git and GitHub" width="100%"/>
 
-Swift · SwiftUI · Xcode · SwiftData · async/await
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Native iOS</strong><br/>
+      Swift · SwiftUI · Xcode · SwiftData · async/await
+    </td>
+    <td align="center" width="50%">
+      <strong>Design &amp; prototyping</strong><br/>
+      Figma · Figma Make
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Data &amp; integrations</strong><br/>
+      Firebase · SQL · NoSQL · REST APIs
+    </td>
+    <td align="center">
+      <strong>Programming languages</strong><br/>
+      Python (scripting, automation and data exploration) · C · Java
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Software engineering</strong><br/>
+      Git · GitHub · Object-oriented programming · MVC · MVVM
+    </td>
+    <td align="center">
+      <strong>AI &amp; development workflow</strong><br/>
+      Codex · Agent Skills · CLI workflows · Machine learning · Computer vision
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Computer science fundamentals</strong><br/>
+      Data structures · Algorithm analysis · Operating systems · Computer architecture · Computer networks · Distributed systems concepts
+    </td>
+    <td align="center">
+      <strong>Academic foundations</strong><br/>
+      Human-computer interaction · Database systems · Front-end and back-end web development · Compilers · Model-driven development
+    </td>
+  </tr>
+</table>
 
-**Design & prototyping**
+</div>
 
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" height="44"/>
+<!-- Technology icons adapted from https://github.com/tandpfun/skill-icons (MIT). -->
 
-Figma · Figma Make
-
-**Data & integrations**
-
-<img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" height="44"/>
-
-Firebase · SQL · NoSQL · REST APIs
-
-**Programming languages**
-
-<img src="https://skillicons.dev/icons?i=py,c,java&theme=dark" alt="Python, C and Java" height="44"/>
-
-Python (scripting, automation and data exploration) · C · Java
-
-**Software engineering**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub" height="44"/>
-
-Git · GitHub · Object-oriented programming · MVC · MVVM
-
-**Computer science fundamentals**
-
-Data structures · Algorithm analysis · Operating systems · Computer architecture · Computer networks · Distributed systems concepts
-
-**Academic foundations**
-
-Human-computer interaction · Database systems · Front-end and back-end web development · Compilers · Model-driven development
-
-**AI & development workflow**
-
-Codex · Agent Skills · CLI workflows · Machine learning · Computer vision
+<img src="./assets/section-divider.svg" alt="" width="100%"/>
 
 ## Currently learning
 
@@ -77,6 +90,8 @@ Codex · Agent Skills · CLI workflows · Machine learning · Computer vision
 
 - *The Pragmatic Programmer* — David Thomas & Andrew Hunt
 - *Refactoring* — Martin Fowler
+
+<img src="./assets/section-divider.svg" alt="" width="100%"/>
 
 ## GitHub activity
 
