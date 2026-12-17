@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" role="img" aria-labelledby="title description">
+  <title id="title">MyList — Planned</title>
+  <desc id="description">A planned native iOS shopping companion for collecting product links, retrieving information through APIs and receiving price alerts.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#17151d"/>
+      <stop offset="1" stop-color="#211a2c"/>
+    </linearGradient>
+    <linearGradient id="icon" x2="1" y2="1">
+      <stop stop-color="#61499a"/>
+      <stop offset="1" stop-color="#342746"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="208" rx="20" fill="url(#background)" stroke="#4b3c61"/>
+  <rect x="26" y="26" width="82" height="82" rx="23" fill="url(#icon)"/>
+  <g stroke="#f1e9ff" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 54h40l-3 32H49zM58 54v-7a9 9 0 0 1 18 0v7"/>
+    <path d="m57 69 5 5 12-12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="132" y="59" fill="#f6f2fa" font-size="32" font-weight="700">MyList</text>
+    <text x="133" y="86" fill="#bcb2ca" font-size="16">Shopping companion for iOS</text>
+    <rect x="774" y="29" width="120" height="32" rx="16" fill="#25212e" stroke="#51475e"/>
+    <circle cx="789" cy="45" r="4.5" fill="#b7a7d1"/>
+    <text x="802" y="50" font-size="12.5" font-weight="700" fill="#d6cce5" letter-spacing=".4">PLANNED</text>
+    <text x="133" y="121" fill="#e1dce8" font-size="19">Collect product links from different stores in one place,</text>
+    <text x="133" y="145" fill="#e1dce8" font-size="19">retrieve product details and receive price change alerts.</text>
+    <text x="133" y="181" fill="#c4b5fd" font-size="14" font-weight="700">iOS  ·  REST APIs  ·  Notifications</text>
+  </g>
+</svg>

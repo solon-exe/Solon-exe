@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" role="img" aria-labelledby="title description">
+  <title id="title">MySelf — In development</title>
+  <desc id="description">Native iOS project exploring application architecture and user-facing features. Swift and iOS.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#17151d"/>
+      <stop offset="1" stop-color="#211a2c"/>
+    </linearGradient>
+    <linearGradient id="icon" x2="1" y2="1">
+      <stop stop-color="#8258c9"/>
+      <stop offset="1" stop-color="#443267"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="208" rx="20" fill="url(#background)" stroke="#4b3c61"/>
+  <rect x="26" y="26" width="82" height="82" rx="23" fill="url(#icon)"/>
+  <g stroke="#f1e9ff" stroke-width="2.8" fill="none" stroke-linecap="round">
+    <circle cx="67" cy="55" r="11"/>
+    <path d="M47 87c0-10 9-16 20-16s20 6 20 16"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="132" y="59" fill="#f6f2fa" font-size="32" font-weight="700">MySelf</text>
+    <text x="133" y="86" fill="#bcb2ca" font-size="16">Native iOS project</text>
+    <rect x="710" y="29" width="184" height="32" rx="16" fill="#332747" stroke="#5f4788"/>
+    <circle cx="725" cy="45" r="4.5" fill="#c4b5fd">
+      <animate attributeName="opacity" values="1;.4;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="738" y="50" font-size="12.5" font-weight="700" fill="#e1d2fc" letter-spacing=".3">IN DEVELOPMENT</text>
+    <text x="133" y="121" fill="#e1dce8" font-size="19">Exploring application architecture and user-facing features</text>
+    <text x="133" y="145" fill="#e1dce8" font-size="19">through hands-on native iOS development.</text>
+    <text x="133" y="181" fill="#c4b5fd" font-size="14" font-weight="700">Swift  ·  iOS</text>
+    <text x="894" y="181" text-anchor="end" fill="#d4baff" font-size="15" font-weight="700">View repository →</text>
+  </g>
+</svg>

@@ -16,19 +16,11 @@ I'm interested in building thoughtful mobile experiences and exploring how AI an
 
 ## Featured projects
 
-### [MySelf](https://github.com/solon-exe/MySelf)
+<a href="https://github.com/solon-exe/MySelf">
+  <img src="./assets/myself-card.svg" alt="MySelf — native iOS project in development. Swift and iOS. Explore the repository." width="100%"/>
+</a>
 
-**Native iOS · In development**
-
-My current Swift project and a hands-on opportunity to develop my iOS skills, explore application architecture, and build user-facing features.
-
-[Explore the repository →](https://github.com/solon-exe/MySelf)
-
-### MyList
-
-**Native iOS · Planned**
-
-A shopping companion designed to bring product links from different websites into one place, retrieve product information through APIs, and notify users when prices change.
+<img src="./assets/mylist-card.svg" alt="MyList — planned iOS shopping companion for saving product links, retrieving product details via APIs, and receiving price alerts." width="100%"/>
 
 ## Technologies & tools
 
@@ -85,7 +77,5 @@ Codex · Agent Skills · CLI workflows · Machine learning · Computer vision
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=solon-exe&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=151319&title_color=c4b5fd&text_color=e4e0eb&icon_color=a78bfa&border_color=38313f" alt="GitHub activity statistics"/>
-
-<img src="./assets/contributions.svg" alt="GitHub contribution activity graph" width="100%"/>
 
 </div>
