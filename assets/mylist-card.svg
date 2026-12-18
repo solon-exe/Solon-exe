@@ -10,12 +10,58 @@
       <stop stop-color="#61499a"/>
       <stop offset="1" stop-color="#342746"/>
     </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#a78bfa" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#c4b5fd" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c4b5fd" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-frame">
+      <rect x="1" y="1" width="918" height="208" rx="20"/>
+    </clipPath>
   </defs>
   <rect x="1" y="1" width="918" height="208" rx="20" fill="url(#background)" stroke="#4b3c61"/>
-  <rect x="26" y="26" width="82" height="82" rx="23" fill="url(#icon)"/>
-  <g stroke="#f1e9ff" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M46 54h40l-3 32H49zM58 54v-7a9 9 0 0 1 18 0v7"/>
-    <path d="m57 69 5 5 12-12"/>
+  <g clip-path="url(#card-frame)">
+    <ellipse cx="67" cy="67" rx="74" ry="72" fill="url(#halo)">
+      <animate attributeName="opacity" values=".45;1;.45" dur="6s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="830" cy="130" rx="132" ry="110" fill="url(#halo)" opacity=".33"/>
+    <rect x="50" y="1" width="170" height="2" rx="1" fill="url(#edge)">
+      <animate attributeName="x" values="-170;920" dur="10s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 3;0 0" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+    <rect x="26" y="26" width="82" height="82" rx="23" fill="url(#icon)"/>
+    <g stroke="#f1e9ff" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M46 54h40l-3 32H49zM58 54v-7a9 9 0 0 1 18 0v7"/>
+      <path d="m57 69 5 5 12-12" stroke-dasharray="30" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" values="30;0;0;30" keyTimes="0;.23;.8;1" dur="5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <g transform="translate(736 80)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="2" width="143" height="70" rx="12" fill="#201a30" stroke="#44345e"/>
+    <path d="M12 22h119M12 36h119M12 50h119" stroke="#8b79b5" stroke-opacity=".17" stroke-dasharray="3 5"/>
+    <path d="M12 23 31 34 48 26 66 45 85 35 109 55 130 49" stroke="#a78bfa" stroke-width="2.4"/>
+    <path d="M12 23 31 34 48 26 66 45 85 35 109 55 130 49" stroke="#e2d1ff" stroke-width="2.6" stroke-dasharray="18 240">
+      <animate attributeName="stroke-dashoffset" values="0;-258" dur="5.5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="130" cy="49" r="4" fill="#d6bbff" stroke="none"/>
+    <circle cx="130" cy="49" r="5" stroke="#d6bbff" stroke-opacity=".7">
+      <animate attributeName="r" values="5;13;5" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".7;0;.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(118 -2)">
+      <rect x="-12" y="-10" width="28" height="28" rx="9" fill="#58417e" stroke="#9f84d5"/>
+      <g stroke="#eee3ff" stroke-width="1.4">
+        <animateTransform attributeName="transform" type="rotate" values="0;0;-10;10;-5;0;0" dur="6s" repeatCount="indefinite" keyTimes="0;.5;.55;.6;.65;.7;1"/>
+        <path d="M-3 8h12L7 5V1a5 5 0 0 0-10 0v4zM1 11h4"/>
+      </g>
+    </g>
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="132" y="59" fill="#f6f2fa" font-size="32" font-weight="700">MyList</text>
