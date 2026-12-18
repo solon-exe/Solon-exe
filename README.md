@@ -19,10 +19,10 @@ I'm interested in building thoughtful mobile experiences and exploring how AI an
 ## Featured projects
 
 <a href="https://github.com/solon-exe/MySelf">
-  <img src="./assets/myself-card.svg" alt="MySelf — native iOS project in development. Swift and iOS. Explore the repository." width="100%"/>
+  <img src="./assets/myself-animated-card.svg" alt="MySelf — native iOS project in development. Swift and iOS. Explore the repository." width="100%"/>
 </a>
 
-<img src="./assets/mylist-card.svg" alt="MyList — planned iOS shopping companion for saving product links, retrieving product details via APIs, and receiving price alerts." width="100%"/>
+<img src="./assets/mylist-animated-card.svg" alt="MyList — planned iOS shopping companion for saving product links, retrieving product details via APIs, and receiving price alerts." width="100%"/>
 
 ## Technologies & tools
 
